@@ -94,6 +94,16 @@ If you want macro-free Excel workbooks, Word templates, and PDF guides that matc
 
 Each product page listed above describes the workbook tabs, templates, and one-time price. The free checklists in this repository remain usable without buying a toolkit.
 
+## Free Interactive Quick-Checks & Practical Guides
+
+No account or email address required:
+
+- [NIS2 Supply-Chain Quick-Check (NL)](https://klaarkracht.nl/check/nis2-leverancierscheck/)
+- [WTTA 2027/2028 Quick-Check (NL)](https://klaarkracht.nl/check/wtta-2027-check/)
+- [EU AI Act Quick-Check (EN)](https://klaarkracht.nl/check/eu-ai-act-check/)
+- [Guide: Answering Enterprise ISO 27001 & EU AI Act Questionnaires as a 15-Person Team (EN)](https://klaarkracht.nl/gids/iso27001-eu-ai-act-sme-guide/)
+- [Partner & Advisor Program (30% referral commission or multi-client license)](https://klaarkracht.nl/partners/)
+
 ## License
 
 MIT License. Copyright (c) 2026 KlaarKracht (Cinder B.V.). See [`LICENSE`](LICENSE).
